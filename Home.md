@@ -2,7 +2,7 @@ Welcome to the nwc_test_repo wiki!
 
 
 # Table of Contents  
-[HR](##headers)  
+[HR](##headers)<br/>
 [Operations](##headers)
 [Investment](##headers)
 [Asset Management](##headers)
